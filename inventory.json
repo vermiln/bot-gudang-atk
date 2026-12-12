@@ -1,0 +1,17 @@
+{
+  "ATK01": {"nama": "Buku Tulis Sinar Dunia 38 Lembar", "stok": 50, "satuan": "pcs"},
+  "ATK02": {"nama": "Buku Tulis Sinar Dunia 58 Lembar", "stok": 40, "satuan": "pcs"},
+  "ATK03": {"nama": "Buku Folio Bergaris 100 Lembar", "stok": 25, "satuan": "pcs"},
+  "ATK04": {"nama": "Pulpen Standard AE7 Hitam", "stok": 120, "satuan": "pcs"},
+  "ATK05": {"nama": "Pulpen Pilot Balliner Biru", "stok": 35, "satuan": "pcs"},
+  "ATK06": {"nama": "Pensil Faber-Castell 2B", "stok": 60, "satuan": "pcs"},
+  "ATK07": {"nama": "Penghapus Karet Joyko Putih", "stok": 45, "satuan": "pcs"},
+  "ATK08": {"nama": "Penggaris Plastik 30 cm", "stok": 30, "satuan": "pcs"},
+  "ATK09": {"nama": "Spidol Whiteboard Snowman Hitam", "stok": 24, "satuan": "pcs"},
+  "ATK10": {"nama": "Spidol Permanen Snowman Hitam", "stok": 20, "satuan": "pcs"},
+  "ATK11": {"nama": "Stapler Joyko HD-10", "stok": 15, "satuan": "unit"},
+  "ATK12": {"nama": "Isi Staples No. 10", "stok": 80, "satuan": "kotak"},
+  "ATK13": {"nama": "Kertas HVS A4 70gsm", "stok": 30, "satuan": "rim"},
+  "ATK14": {"nama": "Map Kertas Snellhecter", "stok": 55, "satuan": "pcs"},
+  "ATK15": {"nama": "Lakban Bening 2 Inch", "stok": 18, "satuan": "roll"}
+}
